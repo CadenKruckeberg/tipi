@@ -1,0 +1,114 @@
+[audio]
+enable_overdrive = true
+enable_sounds = true
+
+[bar.default]
+capsule = true
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "session"
+]
+margin_ends = 0
+radius = 0
+shadow = false
+start = [ "workspaces", "wallpaper" ]
+
+[brightness]
+enable_ddcutil = true
+
+[control_center]
+hidden_tabs = [ "weather" ]
+show_shortcut_labels = false
+
+    [[control_center.shortcuts]]
+    type = "wallpaper"
+
+    [[control_center.shortcuts]]
+    type = "media"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+[desktop_widgets]
+enabled = false
+
+[keybinds]
+down = [ "Down", "Ctrl+n" ]
+up = [ "Up", "Ctrl+p" ]
+
+[location]
+address = "Chicago, United States"
+
+[lockscreen]
+fingerprint = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+[[plugins.source]]
+enabled = false
+kind = "git"
+location = "https://github.com/noctalia-dev/official-plugins"
+name = "official"
+
+[[plugins.source]]
+enabled = false
+kind = "git"
+location = "https://github.com/noctalia-dev/community-plugins"
+name = "community"
+
+[shell]
+clipboard_enabled = false
+corner_radius_scale = 0.0
+font_family = "JetBrainsMono Nerd Font"
+polkit_agent = true
+
+    [shell.animation]
+    enabled = false
+
+    [shell.launcher]
+    categories = false
+    fetch_exchange_rates = false
+    show_app_origin_indicator = false
+
+    [shell.panel]
+    control_center_placement = "floating"
+    control_center_position = "center"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+
+    [shell.screenshot]
+    save_to_file = false
+
+[theme]
+
+    [theme.templates]
+    enable_community_templates = false
+
+[wallpaper]
+transition = [ "fade" ]
+transition_on_startup = true
+
+[weather]
+enabled = false
+unit = "imperial"
+
+[widget.clock]
+format = "{:%a %d %H:%M}"

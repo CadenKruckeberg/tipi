@@ -14,4 +14,3 @@ done
 stow --no-folding -t ~ "$THEME"
 
 swaymsg reload
-dunstctl reload

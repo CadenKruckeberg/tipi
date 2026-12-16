@@ -14,7 +14,6 @@ neovim
 networkmanager
 nmap
 pamixer
-python3
 stow
 tmux
 tree

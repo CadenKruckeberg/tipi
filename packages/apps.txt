@@ -1,7 +1,6 @@
 alacritty
 baobab
 firefox
-fuzzel
 proton-vpn
 vscode
-waybar
+zed-editor

@@ -1,75 +1,72 @@
 # --- Services ---
-exec gtk-launch org.kde.polkit-kde-authentication-agent-1 # this works fine but it could look better
-exec dunst
-exec swayidle -w \
-    timeout 270 'brightnessctl -s set 10%' \
-    resume 'brightnessctl -r' \
-    timeout 300 'swaylock -f -c 000000' \
-    timeout 600 'swaymsg "output * power off"' \
-    resume 'swaymsg "output * power on"' \
-    before-sleep 'swaylock -f -c 000000'
+exec noctalia
 
 # --- Variables ---
+set $ipc noctalia msg
+
 set $mod Mod4
 set $terminal alacritty
 set $fileManager thunar
-set $menu fuzzel
 
 # --- General ---
 bindsym $mod+r reload
-bindsym $mod+space exec $menu
 bindsym $mod+q kill
 bindsym $mod+m exit
 bindsym $mod+e exec $fileManager
-bindsym --release Print exec grim -g "$(slurp)" - | wl-copy
-bindsym $mod+g exec pkill waybar || waybar
+
+# --- Noctalia ---
+bindsym $mod+space exec $ipc panel-toggle launcher
+bindsym $mod+s exec $ipc panel-toggle control-center
+bindsym $mod+comma exec $ipc settings-toggle
+bindsym --release Print exec $ipc screenshot-region
 
 # --- Focus movement ---
-bindsym $mod+Left focus left
-bindsym $mod+Right focus right
-bindsym $mod+Up focus up
-bindsym $mod+Down focus down
+bindsym $mod+h focus left
+bindsym $mod+l focus right
+bindsym $mod+k focus up
+bindsym $mod+j focus down
 mouse_warping container
 
 # --- Mouse ---
 floating_modifier $mod
 
 # --- Workspace switching ---
-bindsym $mod+h workspace number 1
-bindsym $mod+j workspace number 2
-bindsym $mod+k workspace number 3
-bindsym $mod+l workspace number 4
-bindsym $mod+semicolon workspace number 5
-bindsym $mod+6 workspace number 6
-bindsym $mod+7 workspace number 7
+bindsym $mod+y workspace number 1
+bindsym $mod+u workspace number 2
+bindsym $mod+i workspace number 3
+bindsym $mod+o workspace number 4
+bindsym $mod+p workspace number 5
+bindsym $mod+bracketleft workspace number 6
+bindsym $mod+bracketright workspace number 7
 bindsym $mod+8 workspace number 8
 bindsym $mod+9 workspace number 9
 bindsym $mod+0 workspace number 10
 
 # --- Move container to workspace ---
-bindsym $mod+Shift+h move container to workspace number 1
-bindsym $mod+Shift+j move container to workspace number 2
-bindsym $mod+Shift+k move container to workspace number 3
-bindsym $mod+Shift+l move container to workspace number 4
-bindsym $mod+Shift+semicolon move container to workspace number 5
-bindsym $mod+Shift+6 move container to workspace number 6
-bindsym $mod+Shift+7 move container to workspace number 7
+bindsym $mod+Shift+y move container to workspace number 1
+bindsym $mod+Shift+u move container to workspace number 2
+bindsym $mod+Shift+i move container to workspace number 3
+bindsym $mod+Shift+o move container to workspace number 4
+bindsym $mod+Shift+p move container to workspace number 5
+bindsym $mod+Shift+bracketleft move container to workspace number 6
+bindsym $mod+Shift+bracketright move container to workspace number 7
 bindsym $mod+Shift+8 move container to workspace number 8
 bindsym $mod+Shift+9 move container to workspace number 9
 bindsym $mod+Shift+0 move container to workspace number 10
 
+bindsym --locked XF86AudioRaiseVolume exec $ipc volume-up
+bindsym --locked XF86AudioLowerVolume exec $ipc volume-down
+bindsym --locked XF86AudioMute exec $ipc volume-mute
+bindsym --locked XF86AudioMicMute exec $ipc mic-mute
 
-bindsym XF86AudioRaiseVolume exec pamixer -i 5 && paplay ~/.nix-profile/share/mint-artwork/sounds/volume.oga
-bindsym XF86AudioLowerVolume exec pamixer -d 5 && paplay ~/.nix-profile/share/mint-artwork/sounds/volume.oga
-bindsym XF86AudioMute exec pamixer -t
-bindsym XF86AudioMicMute exec pamixer --default-source -t
-bindsym XF86MonBrightnessUp exec brightnessctl -e4 -n2 set 5%+
-bindsym XF86MonBrightnessDown exec brightnessctl -e4 -n2 set 5%-
-bindsym XF86AudioNext exec playerctl next
-bindsym XF86AudioPause exec playerctl play-pause
-bindsym XF86AudioPlay exec playerctl play-pause
-bindsym XF86AudioPrev exec playerctl previous
+bindsym --locked XF86AudioNext exec $ipc media next
+bindsym --locked XF86AudioPause exec $ipc media toggle
+bindsym --locked XF86AudioPlay exec $ipc media toggle
+bindsym --locked XF86AudioPrev exec $ipc media previous
+bindsym --locked XF86AudioStop exec $ipc media stop
 
+bindsym --locked XF86MonBrightnessUp exec $ipc brightness-up
+bindsym --locked XF86MonBrightnessDown exec $ipc brightness-down
 
 # --- Window Styling and Sizing ---
 default_border normal none

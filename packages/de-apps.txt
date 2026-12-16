@@ -1,7 +1,3 @@
-grim
-pavucontrol
-slurp
-swayimg
 thunar
 vlc
 zathura
