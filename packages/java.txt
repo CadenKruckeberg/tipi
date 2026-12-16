@@ -1,4 +1,4 @@
-jetbrains.idea
+intellij-idea
 jdk25
 jdt-language-server
 maven
