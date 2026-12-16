@@ -52,6 +52,8 @@ address = "Chicago, United States"
 
 [lockscreen]
 fingerprint = false
+transition = [ "fade" ]
+transition_duration = 500
 
 [lockscreen_widgets]
 enabled = false
