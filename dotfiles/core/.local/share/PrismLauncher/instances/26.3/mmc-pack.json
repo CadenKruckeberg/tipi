@@ -1,6 +1,11 @@
 {
     "components": [
         {
+            "cachedConflicts": [
+                {
+                    "uid": "org.lwjgl"
+                }
+            ],
             "cachedName": "LWJGL 3",
             "cachedVersion": "3.4.3",
             "cachedVolatile": true,
@@ -36,6 +41,20 @@
             "version": "26.3"
         },
         {
+            "cachedConflicts": [
+                {
+                    "uid": "com.mumfrey.liteloader"
+                },
+                {
+                    "uid": "net.minecraftforge"
+                },
+                {
+                    "uid": "net.neoforged"
+                },
+                {
+                    "uid": "org.quiltmc.quilt-loader"
+                }
+            ],
             "cachedName": "Fabric Loader",
             "cachedRequires": [
                 {
