@@ -8,7 +8,7 @@ end = [ "network", "tray", "notifications", "bluetooth", "volume", "brightness",
 margin_ends = 0
 radius = 0
 shadow = false
-start = [ "wallpaper", "workspaces", "media" ]
+start = [ "wallpaper", "workspaces", "audio_visualizer", "media" ]
 widget_spacing = 13
 
 [brightness]
@@ -104,3 +104,14 @@ unit = "imperial"
 
 [widget.clock]
 format = "{:%a %d %H:%M}"
+
+[widget.audio_visualizer]
+color_2 = "secondary"
+mirrored = false
+show_wave = true
+
+[widget.media]
+art_size = 30
+hide_when_no_media = true
+show_progress = true
+title_scroll = "always"
