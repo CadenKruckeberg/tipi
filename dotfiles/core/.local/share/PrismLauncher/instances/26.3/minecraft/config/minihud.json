@@ -135,7 +135,6 @@
     "debugMessages": false,
     "dontClearStoredSeedOnDimensionChange": true,
     "beaconRangeOverlayCheckPrimaryEffect": false,
-    "conduitRangeOverlayCombineQuads": true,
     "conduitRangeOverlayOutlines": false,
     "conduitRangeOverlayThrough": false,
     "lightningRodRangeOverlayCombineQuads": true,
@@ -201,12 +200,26 @@
     "lightLevelNumberCondition": "always",
     "lightLevelNumbers": "block",
     "hudAlignment": "top_left",
+    "hudDisplayChat": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "hudDisplayInventory": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "biomeOverlayFixed": false,
     "biomeOverlayRange": 4,
     "biomeOverlayRangeVertical": 0,
     "blockPosFormat": "Block: %d, %d, %d",
     "blockGridOverlayRadius": 32,
     "coordinateFormat": "x: %.1f y: %.1f z: %.1f",
     "copperAgingMode": "mc_time",
+    "defaultLineWidth": 2.0,
     "dateFormatType": "regular",
     "dateFormatString": "yyyy-MM-dd HH:mm:ss",
     "dateFormatMinecraft": "MC time: (day {DAY}) {HOUR}:{MIN}:xx",

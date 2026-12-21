@@ -59,6 +59,18 @@
         "keys": ""
       }
     },
+    "freeCameraActivateLastPreset": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "freeCameraLiveUpdatePreset": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
     "handRestockPre": true,
     "hangableEntityBypassInverse": false,
     "inventoryPreviewVillagerBGColor": false,

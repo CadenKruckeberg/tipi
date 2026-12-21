@@ -20,6 +20,18 @@
         "keys": ""
       }
     },
+    "enableDataTagErrorMessages": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "enableNetworkStatusMessages": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
     "enableLargeBarrelPreview": {
       "enabled": false,
       "hotkey": {
