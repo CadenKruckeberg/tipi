@@ -128,7 +128,7 @@
     "entityReachDistance": 3.0,
     "fastBlockPlacementCount": 2,
     "fastLeftClickCount": 10,
-    "fastRightClickCount": 10,
+    "fastRightClickCount": 50,
     "fillCloneLimit": 10000000,
     "flyDecelerationFactor": 0.4,
     "flySpeedPreset1": 0.01,
