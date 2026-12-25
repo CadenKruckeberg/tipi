@@ -115,3 +115,7 @@ art_size = 30
 hide_when_no_media = true
 show_progress = true
 title_scroll = "always"
+
+[widget.network]
+show_label = false
+vpn_status = "both"
