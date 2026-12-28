@@ -103,7 +103,7 @@ enabled = false
 unit = "imperial"
 
 [widget.clock]
-format = "{:%a %d %H:%M}"
+format = "{:%a %-d %-I:%M %p}"
 
 [widget.audio_visualizer]
 color_2 = "secondary"
